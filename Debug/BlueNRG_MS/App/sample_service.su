@@ -1,0 +1,12 @@
+../BlueNRG_MS/App/sample_service.c:86:12:Add_Sample_Service	96	static
+../BlueNRG_MS/App/sample_service.c:125:6:Make_Connection	72	static
+../BlueNRG_MS/App/sample_service.c:172:6:startReadACCCharHandle	40	static
+../BlueNRG_MS/App/sample_service.c:189:6:startReadSAMPRCharHandle	40	static
+../BlueNRG_MS/App/sample_service.c:208:6:receiveData	32	static
+../BlueNRG_MS/App/sample_service.c:238:6:sendData	24	static
+../BlueNRG_MS/App/sample_service.c:253:6:enableNotification	16	static
+../BlueNRG_MS/App/sample_service.c:273:6:Attribute_Modified_CB	16	static
+../BlueNRG_MS/App/sample_service.c:289:6:GAP_ConnectionComplete_CB	24	static
+../BlueNRG_MS/App/sample_service.c:306:6:GAP_DisconnectionComplete_CB	8	static
+../BlueNRG_MS/App/sample_service.c:327:6:GATT_Notification_CB	16	static
+../BlueNRG_MS/App/sample_service.c:341:6:user_notify	56	static

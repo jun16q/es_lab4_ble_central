@@ -1,0 +1,5 @@
+../BlueNRG_MS/App/app_bluenrg_ms.c:118:6:MX_BlueNRG_MS_Init	12
+../BlueNRG_MS/App/app_bluenrg_ms.c:239:6:MX_BlueNRG_MS_Process	1
+../BlueNRG_MS/App/app_bluenrg_ms.c:259:13:User_Init	1
+../BlueNRG_MS/App/app_bluenrg_ms.c:276:13:User_Process	16
+../BlueNRG_MS/App/app_bluenrg_ms.c:345:6:BSP_PB_Callback	1
